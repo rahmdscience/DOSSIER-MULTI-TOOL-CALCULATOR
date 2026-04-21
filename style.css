@@ -1,0 +1,142 @@
+/* --- ATURAN MUTLAK NEO-BRUTALISM --- */
+* {
+  border-radius: 0 !important;
+  box-sizing: border-box;
+}
+
+/* Background Kertas Bertekstur */
+body {
+  font-family: "Crimson Text", serif;
+  background-color: #f4f1ea;
+  background-image: radial-gradient(#dcd7ce 2px, transparent 2px);
+  background-size: 20px 20px;
+  color: #1a1a1a;
+  min-height: 100vh;
+}
+
+/* Tipografi UI Fungsional */
+.ui-text,
+label,
+input,
+select,
+button {
+  font-family: "Courier Prime", monospace !important;
+  text-transform: uppercase;
+}
+
+/* Komponen Kotak Utama */
+.neo-box {
+  background-color: #f4f1ea;
+  border: 3px solid #1a1a1a;
+  box-shadow: 8px 8px 0px #1a1a1a;
+}
+
+/* Tampilan Input Layar Kalkulator */
+.display-input {
+  height: 64px;
+  width: 100%;
+  background: #fff;
+  border: 3px solid #1a1a1a;
+  box-shadow: inset 4px 4px 0px rgba(0, 0, 0, 0.05);
+  color: #1a1a1a;
+  font-size: 2rem;
+  padding: 0 12px;
+  text-align: right;
+  font-weight: bold;
+}
+
+.display-input:focus {
+  outline: none;
+  border-color: #1a1a1a;
+  background: #f4f1ea;
+}
+
+/* Input Utility */
+.utility-input {
+  width: 100%;
+  padding: 8px 12px;
+  background: #fff;
+  border: 3px solid #1a1a1a;
+  box-shadow: inset 4px 4px 0px rgba(0, 0, 0, 0.05);
+  color: #1a1a1a;
+  font-weight: bold;
+  appearance: none;
+}
+
+.utility-input:focus {
+  outline: none;
+  background: #f4f1ea;
+}
+
+select.utility-input {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%231a1a1a' stroke-width='2' d='M6 8l4 4 4-4'/%3e%3c/svg%3e");
+  background-position: right 0.5rem center;
+  background-repeat: no-repeat;
+  background-size: 1.5em 1.5em;
+  padding-right: 2.5rem;
+}
+
+/* Tombol Brutalist Fisik */
+.neo-btn {
+  background: #f4f1ea;
+  border: 3px solid #1a1a1a;
+  box-shadow: 4px 4px 0px #1a1a1a;
+  color: #1a1a1a;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: none;
+}
+
+/* Interaksi Ditekan */
+.neo-btn:active,
+.tab-button.active,
+.calc-button.active-key {
+  transform: translate(4px, 4px);
+  box-shadow: 0px 0px 0px #1a1a1a !important;
+  background-color: #1a1a1a;
+  color: #f4f1ea;
+}
+
+/* Modifikasi Warna Tombol Tertentu */
+.calc-button.operator {
+  color: #9e2a2b;
+}
+
+.calc-button.clear {
+  color: #9e2a2b;
+}
+
+.calc-button.equals {
+  background-color: #386641;
+  color: #f4f1ea;
+}
+
+.calc-button.equals:active,
+.calc-button.equals.active-key {
+  background-color: #1a1a1a;
+}
+
+/* Utilitas Tab */
+.tab-button {
+  flex: 1;
+  padding: 8px 4px;
+  font-size: 0.75rem;
+  text-align: center;
+  border-right: none;
+}
+
+.tab-button:last-child {
+  border-right: 3px solid #1a1a1a;
+}
+
+/* Animasi Snappy untuk Modal */
+.modal {
+  display: none;
+}
+
+.modal.active {
+  display: flex;
+}
